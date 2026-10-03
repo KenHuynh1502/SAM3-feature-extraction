@@ -1,0 +1,9 @@
+# Ignore PyTorch model weights (GitHub blocks files > 100MB)
+*.pt
+*.pth
+
+# Ignore output data & images
+*_extracted/
+*.PNG
+*.jpg
+*.jpeg
