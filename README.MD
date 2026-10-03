@@ -8,7 +8,7 @@ An interactive tool built with Python, OpenCV, and Ultralytics SAM (Segment Anyt
 
 * **Interactive Point Labeling:** Click on wear particles in microscope images to guide SAM segmentation.
 * **Asynchronous Multi-Threaded Processing:** Smooth GUI performance with background segmentation and feature extraction.
-* **Natural Image Sorting:** Processes files in natural numerical order (`1a.PNG` $\rightarrow$ `100a.PNG`).
+* **Natural Image Sorting:** Processes files in natural numerical order (`1.PNG` $\rightarrow$ `100.PNG`).
 * **Automated Feature Extraction:** Computes geometric, morphological, intensity, surface roughness (Ra, Rq, skewness, kurtosis), GLCM texture, fractal dimension, and Hu moments.
 * **Calibration & Physical Unit Conversion:** Automatically converts pixel measurements to micrometers ($\mu\text{m}$) and square micrometers ($\mu\text{m}^2$).
 * **Structured Output Export:** Generates structured CSV feature reports and splits segmented image assets into 5 distinct folders.
@@ -48,7 +48,11 @@ pip install numpy opencv-python pandas scipy scikit-image ultralytics
 
 ### 2. SAM Weights
 
-Ensure you have the SAM model weights file (`sam3.pt` or `sam2_b.pt` depending on your model version) placed in your working directory, or update the model path in `main()`.
+Ensure you have the SAM model weights file (`sam3.pt` or `sam2_b.pt` depending on your model version) 
+
+Download sam3.pt directly from Hugging Face: https://huggingface.co/facebook/sam3/tree/main.
+
+Place the downloaded sam3.pt file directly in the root directory of this project before running the script.
 
 ---
 
