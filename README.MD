@@ -30,6 +30,7 @@ OUTPUT_DIR/
     ├── 03_bg_only/            # Background image with particle removed (.jpg)
     ├── 04_fg_transparent/     # Segmented particle on transparent background (.png)
     └── 05_measurements/       # Visual overlays with bounding boxes, length (L), and width (W) (.png)
+    └── 06_crop/               # Cropped objects (.jpg)
 
 ```
 
