@@ -1,4 +1,4 @@
-# Interactive SAM Microscopic Wear Particle Feature Extractor
+# Interactive SAM Feature Extractor
 
 An interactive tool built with Python, OpenCV, and Ultralytics SAM (Segment Anything Model) for segmenting microscope images, extracting multi-dimensional particle morphology and surface texture features, and saving structured assets.
 
